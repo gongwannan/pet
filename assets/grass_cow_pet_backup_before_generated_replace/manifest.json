@@ -1,0 +1,398 @@
+[
+  {
+    "file": "idle_stand_daze.png",
+    "slug": "idle_stand_daze",
+    "label": "基础待机/站着发呆",
+    "size": [
+      256,
+      256
+    ],
+    "format": "PNG",
+    "background": "transparent"
+  },
+  {
+    "file": "idle_sleep_prone.png",
+    "slug": "idle_sleep_prone",
+    "label": "基础待机/趴着睡觉",
+    "size": [
+      256,
+      256
+    ],
+    "format": "PNG",
+    "background": "transparent"
+  },
+  {
+    "file": "idle_lazy_lie.png",
+    "slug": "idle_lazy_lie",
+    "label": "基础待机/慵懒躺平",
+    "size": [
+      256,
+      256
+    ],
+    "format": "PNG",
+    "background": "transparent"
+  },
+  {
+    "file": "idle_head_tilt_blink.png",
+    "slug": "idle_head_tilt_blink",
+    "label": "基础待机/歪头眨眼",
+    "size": [
+      256,
+      256
+    ],
+    "format": "PNG",
+    "background": "transparent"
+  },
+  {
+    "file": "move_walk.png",
+    "slug": "move_walk",
+    "label": "移动状态/走路",
+    "size": [
+      256,
+      256
+    ],
+    "format": "PNG",
+    "background": "transparent"
+  },
+  {
+    "file": "move_tiny_run.png",
+    "slug": "move_tiny_run",
+    "label": "移动状态/小碎步跑动",
+    "size": [
+      256,
+      256
+    ],
+    "format": "PNG",
+    "background": "transparent"
+  },
+  {
+    "file": "move_sway.png",
+    "slug": "move_sway",
+    "label": "移动状态/左右摇摆",
+    "size": [
+      256,
+      256
+    ],
+    "format": "PNG",
+    "background": "transparent"
+  },
+  {
+    "file": "move_jump.png",
+    "slug": "move_jump",
+    "label": "移动状态/蹦跳",
+    "size": [
+      256,
+      256
+    ],
+    "format": "PNG",
+    "background": "transparent"
+  },
+  {
+    "file": "emotion_laugh.png",
+    "slug": "emotion_laugh",
+    "label": "情绪交互/开心大笑",
+    "size": [
+      256,
+      256
+    ],
+    "format": "PNG",
+    "background": "transparent"
+  },
+  {
+    "file": "emotion_shy_blush.png",
+    "slug": "emotion_shy_blush",
+    "label": "情绪交互/害羞脸红",
+    "size": [
+      256,
+      256
+    ],
+    "format": "PNG",
+    "background": "transparent"
+  },
+  {
+    "file": "emotion_wronged_pout.png",
+    "slug": "emotion_wronged_pout",
+    "label": "情绪交互/委屈瘪嘴",
+    "size": [
+      256,
+      256
+    ],
+    "format": "PNG",
+    "background": "transparent"
+  },
+  {
+    "file": "emotion_angry_puff.png",
+    "slug": "emotion_angry_puff",
+    "label": "情绪交互/生气鼓脸",
+    "size": [
+      256,
+      256
+    ],
+    "format": "PNG",
+    "background": "transparent"
+  },
+  {
+    "file": "emotion_surprised.png",
+    "slug": "emotion_surprised",
+    "label": "情绪交互/惊讶瞪眼",
+    "size": [
+      256,
+      256
+    ],
+    "format": "PNG",
+    "background": "transparent"
+  },
+  {
+    "file": "emotion_nuzzle.png",
+    "slug": "emotion_nuzzle",
+    "label": "情绪交互/撒娇蹭蹭",
+    "size": [
+      256,
+      256
+    ],
+    "format": "PNG",
+    "background": "transparent"
+  },
+  {
+    "file": "fun_eat_grass.png",
+    "slug": "fun_eat_grass",
+    "label": "趣味互动/吃青草",
+    "size": [
+      256,
+      256
+    ],
+    "format": "PNG",
+    "background": "transparent"
+  },
+  {
+    "file": "fun_tail_wag.png",
+    "slug": "fun_tail_wag",
+    "label": "趣味互动/甩尾巴",
+    "size": [
+      256,
+      256
+    ],
+    "format": "PNG",
+    "background": "transparent"
+  },
+  {
+    "file": "fun_scratch.png",
+    "slug": "fun_scratch",
+    "label": "趣味互动/挠痒痒",
+    "size": [
+      256,
+      256
+    ],
+    "format": "PNG",
+    "background": "transparent"
+  },
+  {
+    "file": "fun_yawn.png",
+    "slug": "fun_yawn",
+    "label": "趣味互动/打哈欠",
+    "size": [
+      256,
+      256
+    ],
+    "format": "PNG",
+    "background": "transparent"
+  },
+  {
+    "file": "fun_wink.png",
+    "slug": "fun_wink",
+    "label": "趣味互动/眨眼wink",
+    "size": [
+      256,
+      256
+    ],
+    "format": "PNG",
+    "background": "transparent"
+  },
+  {
+    "file": "fun_v_sign.png",
+    "slug": "fun_v_sign",
+    "label": "趣味互动/比耶",
+    "size": [
+      256,
+      256
+    ],
+    "format": "PNG",
+    "background": "transparent"
+  },
+  {
+    "file": "fun_ear_wiggle.png",
+    "slug": "fun_ear_wiggle",
+    "label": "趣味互动/摇耳朵",
+    "size": [
+      256,
+      256
+    ],
+    "format": "PNG",
+    "background": "transparent"
+  },
+  {
+    "file": "special_sunbathe.png",
+    "slug": "special_sunbathe",
+    "label": "特殊彩蛋/晒太阳",
+    "size": [
+      256,
+      256
+    ],
+    "format": "PNG",
+    "background": "transparent"
+  },
+  {
+    "file": "special_peek.png",
+    "slug": "special_peek",
+    "label": "特殊彩蛋/偷偷探头",
+    "size": [
+      256,
+      256
+    ],
+    "format": "PNG",
+    "background": "transparent"
+  },
+  {
+    "file": "special_ball.png",
+    "slug": "special_ball",
+    "label": "特殊彩蛋/缩成一团",
+    "size": [
+      256,
+      256
+    ],
+    "format": "PNG",
+    "background": "transparent"
+  },
+  {
+    "file": "special_fart.png",
+    "slug": "special_fart",
+    "label": "特殊彩蛋/放屁小特效",
+    "size": [
+      256,
+      256
+    ],
+    "format": "PNG",
+    "background": "transparent"
+  },
+  {
+    "file": "special_sweat.png",
+    "slug": "special_sweat",
+    "label": "特殊彩蛋/流汗",
+    "size": [
+      256,
+      256
+    ],
+    "format": "PNG",
+    "background": "transparent"
+  },
+  {
+    "file": "meme_singing_mic.png",
+    "slug": "meme_singing_mic",
+    "label": "表情包/严肃唱歌麦克风",
+    "size": [
+      256,
+      256
+    ],
+    "format": "PNG",
+    "background": "transparent"
+  },
+  {
+    "file": "meme_smug_side_eye.png",
+    "slug": "meme_smug_side_eye",
+    "label": "表情包/得意斜眼",
+    "size": [
+      256,
+      256
+    ],
+    "format": "PNG",
+    "background": "transparent"
+  },
+  {
+    "file": "meme_heart_eyes.png",
+    "slug": "meme_heart_eyes",
+    "label": "表情包/爱心眼",
+    "size": [
+      256,
+      256
+    ],
+    "format": "PNG",
+    "background": "transparent"
+  },
+  {
+    "file": "meme_crying.png",
+    "slug": "meme_crying",
+    "label": "表情包/爆哭",
+    "size": [
+      256,
+      256
+    ],
+    "format": "PNG",
+    "background": "transparent"
+  },
+  {
+    "file": "meme_dizzy.png",
+    "slug": "meme_dizzy",
+    "label": "表情包/晕乎乎",
+    "size": [
+      256,
+      256
+    ],
+    "format": "PNG",
+    "background": "transparent"
+  },
+  {
+    "file": "meme_question.png",
+    "slug": "meme_question",
+    "label": "表情包/疑惑",
+    "size": [
+      256,
+      256
+    ],
+    "format": "PNG",
+    "background": "transparent"
+  },
+  {
+    "file": "meme_snack_time.png",
+    "slug": "meme_snack_time",
+    "label": "表情包/吃瓜围观",
+    "size": [
+      256,
+      256
+    ],
+    "format": "PNG",
+    "background": "transparent"
+  },
+  {
+    "file": "meme_star_excited.png",
+    "slug": "meme_star_excited",
+    "label": "表情包/星星兴奋",
+    "size": [
+      256,
+      256
+    ],
+    "format": "PNG",
+    "background": "transparent"
+  },
+  {
+    "file": "meme_no_energy.png",
+    "slug": "meme_no_energy",
+    "label": "表情包/没电躺平",
+    "size": [
+      256,
+      256
+    ],
+    "format": "PNG",
+    "background": "transparent"
+  },
+  {
+    "file": "meme_proud_victory.png",
+    "slug": "meme_proud_victory",
+    "label": "表情包/胜利臭美",
+    "size": [
+      256,
+      256
+    ],
+    "format": "PNG",
+    "background": "transparent"
+  }
+]
