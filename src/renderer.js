@@ -11,8 +11,8 @@ const BUBBLE_LINE_HEIGHT = 15;
 const BUBBLE_GAP = 8;
 const QUOTE_HEIGHT = 28;
 const QUOTE_GAP = 2;
-const QUOTE_MIN_WIDTH = 156;
-const QUOTE_MAX_WIDTH = 260;
+const QUOTE_MIN_WIDTH = 112;
+const QUOTE_MAX_WIDTH = 200;
 const SETTINGS_MIN_WIDTH = 240;
 const ACTIVE_IDLE_DELAY = [9000, 18000];
 const QUIET_IDLE_DELAY = [24000, 45000];
@@ -234,7 +234,7 @@ function updateQuoteWidth() {
       QUOTE_MIN_WIDTH,
       Math.min(
         QUOTE_MAX_WIDTH,
-        Math.max(symbolWidth + priceWidth + 28, timeWidth + 16)
+        Math.max(symbolWidth + priceWidth + 10, timeWidth + 10)
       )
     )
   );
@@ -311,7 +311,7 @@ function scheduleQuoteRefresh(immediate = false) {
   }
 
   if (immediate) refreshQuote();
-  const interval = Math.max(30, Number(state.settings.quoteRefresh) || 60) * 1000;
+  const interval = Math.max(10, Number(state.settings.quoteRefresh) || 60) * 1000;
   quoteState.timer = window.setInterval(refreshQuote, interval);
 }
 

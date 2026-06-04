@@ -3,7 +3,7 @@
   --pet-margin: 10px;
   --bubble-width: 86px;
   --quote-offset: 30px;
-  --quote-width: 156px;
+  --quote-width: 112px;
   --panel: rgba(246, 255, 241, 0.92);
   --panel-border: rgba(96, 167, 91, 0.32);
   --ink: #3a4a39;
@@ -258,12 +258,12 @@ select {
   display: grid;
   grid-template-columns: auto minmax(0, 1fr);
   grid-template-rows: 14px 10px;
-  column-gap: 5px;
+  column-gap: 2px;
   align-items: center;
-  width: min(max(var(--quote-width, 156px), calc(var(--pet-size) * 0.82)), calc(100vw - var(--pet-margin) * 2));
+  width: min(max(var(--quote-width, 112px), 96px), calc(100vw - var(--pet-margin) * 2));
   max-width: calc(100vw - var(--pet-margin) * 2);
   height: 28px;
-  padding: 3px 7px;
+  padding: 3px 4px;
   border: 1px solid rgba(96, 167, 91, 0.28);
   border-radius: 8px;
   background: rgba(250, 255, 247, 0.9);
